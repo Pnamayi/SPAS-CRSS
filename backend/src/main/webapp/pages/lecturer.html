@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<!-- lecturer.html : LECTURER DASHBOARD -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPAS - Lecturer</title>
+  <link rel="stylesheet" href="..\\css\\style.css">
+</head>
+<body>
+  <header>
+    <h1>Lecturer Dashboard</h1>
+    <div><span class="who" id="who"></span> <button class="light" onclick="logout()">Logout</button></div>
+  </header>
+  <main>
+    <div id="msg" class="msg"></div>
+    <div class="card">
+      <h2>My teaching timetable</h2>
+      <div id="timetable">Loading...</div>
+    </div>
+  </main>
+  <script src="..\\js\\api.js"></script>
+  <script src="..\\js\\lecturer.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+/* ===== SPAS shared styles (used by every page) ===== */
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #f4f6f9; margin: 0; color: #333; }
+header { background: #17365d; color: #fff; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; }
+header h1 { font-size: 18px; margin: 0; }
+header .who { font-size: 14px; }
+main { max-width: 1000px; margin: 24px auto; padding: 0 16px; }
+.card { background: #fff; border-radius: 8px; padding: 20px; margin-bottom: 20px; box-shadow: 0 1px 4px rgba(0,0,0,.12); }
+.card h2 { margin-top: 0; font-size: 18px; color: #17365d; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 8px; border-bottom: 1px solid #e3e6ea; }
+th { background: #eef2f7; }
+input { padding: 9px; width: 100%; margin: 6px 0 12px; border: 1px solid #bbb; border-radius: 4px; }
+label { font-size: 14px; font-weight: bold; }
+button { background: #17365d; color: #fff; border: 0; padding: 8px 14px; border-radius: 4px; cursor: pointer; }
+button:hover { background: #24508b; }
+button.danger { background: #b3261e; }
+button.light { background: #fff; color: #17365d; border: 1px solid #fff; }
+.tabs { display: flex; gap: 8px; margin-bottom: 16px; flex-wrap: wrap; }
+.tabs button { background: #dfe6ef; color: #17365d; }
+.tabs button.active { background: #17365d; color: #fff; }
+.msg { padding: 10px; border-radius: 4px; margin-bottom: 14px; display: none; font-size: 14px; }
+.msg.ok { background: #e3f4e6; color: #1b5e20; display: block; }
+.msg.err { background: #fde7e7; color: #b3261e; display: block; }
+.login-box { max-width: 380px; margin: 80px auto; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }

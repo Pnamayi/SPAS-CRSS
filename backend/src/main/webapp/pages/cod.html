@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<!-- cod.html : CHAIR OF DEPARTMENT (CoD) DASHBOARD -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPAS - CoD</title>
+  <link rel="stylesheet" href="..\\css\\style.css">
+</head>
+<body>
+  <header>
+    <h1>Chair of Department Dashboard</h1>
+    <div><span class="who" id="who"></span> <button class="light" onclick="logout()">Logout</button></div>
+  </header>
+  <main>
+    <div id="msg" class="msg"></div>
+    <div class="tabs" id="tabs">
+      <button data-tab="courses" class="active">Courses</button>
+      <button data-tab="students">Students</button>
+      <button data-tab="lecturers">Lecturers</button>
+      <button data-tab="semesters">Semesters</button>
+    </div>
+
+    <div id="tab-courses">
+      <div class="card">
+        <h2>Add a course</h2>
+        <div class="grid2">
+          <div><label>Course code</label><input id="cCode"></div>
+          <div><label>Course title</label><input id="cTitle"></div>
+          <div><label>Credit hours</label><input id="cCredits" type="number" min="1"></div>
+          <div><label>Description</label><input id="cDesc"></div>
+        </div>
+        <button onclick="addCourse()">Add course</button>
+      </div>
+      <div class="card"><h2>All courses</h2><div id="coursesList">Loading...</div></div>
+    </div>
+
+    <div id="tab-students" style="display:none"><div class="card"><h2>All students</h2><div id="studentsList"></div></div></div>
+    <div id="tab-lecturers" style="display:none"><div class="card"><h2>All lecturers</h2><div id="lecturersList"></div></div></div>
+    <div id="tab-semesters" style="display:none"><div class="card"><h2>Academic semesters</h2><div id="semestersList"></div></div></div>
+  </main>
+  <script src="..\\js\\api.js"></script>
+  <script src="..\\js\\cod.js"></script>
+</body>
+</html>

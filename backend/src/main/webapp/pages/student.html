@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<!-- student.html : STUDENT DASHBOARD -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPAS - Student</title>
+  <link rel="stylesheet" href="..\\css\\style.css">
+</head>
+<body>
+  <header>
+    <h1>Student Dashboard</h1>
+    <div><span class="who" id="who"></span> <button class="light" onclick="logout()">Logout</button></div>
+  </header>
+  <main>
+    <div id="msg" class="msg"></div>
+    <div class="card"><h2>Available courses</h2><div id="courses">Loading...</div></div>
+    <div class="card"><h2>My registrations</h2><div id="registrations">Loading...</div></div>
+    <div class="card"><h2>My course history</h2><div id="history">Loading...</div></div>
+  </main>
+  <script src="..\\js\\api.js"></script>
+  <script src="..\\js\\student.js"></script>
+</body>
+</html>
